@@ -1,0 +1,202 @@
+Está escrita de forma clara, precisa y completa, como si fuera un encargo técnico formal, incluyendo contexto, objetivos, fases, y el tipo de ayuda que se espera.
+
+
+---
+
+📝 Encargo para Asistente IA o Desarrollador: Proyecto Asistente IA VR en Meta Quest 3
+
+Hola, estoy trabajando en un proyecto personal donde quiero desarrollar un asistente inteligente en realidad virtual para Meta Quest 3, y necesito tu ayuda para revisar, optimizar y mejorar técnicamente todo el flujo.
+
+
+---
+
+✅ Objetivo del proyecto
+
+Crear un asistente conversacional local y gratuito, que funcione directamente en las gafas Meta Quest 3 conectadas a un PC, y que sea capaz de:
+
+1. Ver lo que el usuario ve (visión artificial con IA, usando capturas desde el visor o passthrough).
+
+
+2. Escuchar y entender lo que dice el usuario (con reconocimiento de voz en español usando Whisper).
+
+
+3. Responder en voz alta y texto dentro de VR (con texto a voz + subtítulos en pantalla).
+
+
+4. Ejecutarse completamente offline y sin coste, usando modelos locales open-source.
+
+
+
+
+---
+
+📦 Componentes ya definidos
+
+La solución se divide en 5 fases y ya tenemos una guía paso a paso preparada. Se han implementado o planificado los siguientes módulos:
+
+🔹 FASE 1: Preparación del entorno
+
+Activación del modo desarrollador en Meta Quest 3.
+
+Conexión de las gafas al PC con Oculus Link o Air Link.
+
+Instalación de herramientas: Unity Hub, Python 3.11+, Visual Studio Community.
+
+
+🔹 FASE 2: Instalación de IAs locales
+
+Modelos instalados:
+
+openai-whisper (para voz a texto)
+
+TTS (para texto a voz en español)
+
+LLaVA (visión + lenguaje con imágenes)
+
+OCR (pytesseract opcional)
+
+
+Opción de usar LLM local:
+
+Phi-3 (por defecto, ligero y rápido)
+
+Mistral 7B (opcional, más inteligente pero más pesado)
+
+
+
+🔹 FASE 3: Servidor IA en Python
+
+Servidor REST con FastAPI que:
+
+Recibe audio y devuelve transcripción
+
+Analiza imágenes con LLaVA
+
+Genera respuestas con un LLM
+
+Devuelve TTS (voz sintetizada en español)
+
+
+
+🔹 FASE 4: App Unity VR
+
+Proyecto Unity con:
+
+Canvas para mostrar subtítulos y respuestas
+
+Scripts en C# que hacen peticiones al servidor
+
+Subtítulos animados en sincronía con la voz
+
+Modo XR activo desde el principio
+
+Build para Quest 3 en Android
+
+
+
+🔹 FASE 5: Integración total
+
+Flujo de datos:
+
+Voz del usuario → servidor → texto → IA responde → voz + subtítulos en visor
+
+Captura desde el visor → análisis visual con IA → descripción hablada y visual
+
+
+Comandos por voz configurables ("haz una foto", "silencio", "describe lo que ves")
+
+
+
+---
+
+⚙️ Tecnologías usadas
+
+Python (FastAPI, Whisper, Hugging Face Transformers, TTS)
+
+Unity 2022 LTS + XR Plugin Management + WebRequests
+
+Meta Quest 3 + Oculus SDK
+
+Modelos LLM vía Ollama o HuggingFace
+
+Open Source (todo offline, gratuito)
+
+
+
+---
+
+🎯 Lo que necesito que hagas:
+
+1. Revisar todo el flujo técnico (código Python y Unity)
+
+Comprobar que no hay errores de seguridad, rendimiento o dependencias innecesarias
+
+Sugerir mejoras en la arquitectura del servidor (por ejemplo: hilos, sockets, sockets WebRTC si fuese útil)
+
+
+2. Optimizar el rendimiento
+
+Mejorar el uso de GPU y RAM en el PC
+
+Optimizar llamadas HTTP o pasar a WebSockets si mejora latencia
+
+Comprimir modelos si es viable sin perder precisión
+
+
+3. Mejorar la naturalidad y eficiencia de la interacción
+
+Mejorar las respuestas del LLM (prompt engineering, temperatura, etc.)
+
+Aumentar la fluidez entre escucha, análisis y respuesta
+
+Añadir control por gestos o comandos táctiles en VR (opcional)
+
+
+4. Simplificar aún más la experiencia de instalación
+
+Ver si se puede automatizar con scripts únicos
+
+Generar instaladores o bundles ejecutables
+
+
+5. De ser posible, añadir estas funciones opcionales:
+
+Integración con cámara passthrough en tiempo real
+
+Control de objetos 3D en Unity por comandos ("acércate", "mira a la izquierda")
+
+Logs de interacción (voz, imágenes, texto)
+
+Soporte multilenguaje (español y otros)
+
+
+
+---
+
+💬 Notas adicionales
+
+Se usará Phi-3 como modelo por defecto por su equilibrio entre rendimiento y calidad.
+
+Mistral 7B también está instalado y puede activarse por comando o botón en la interfaz.
+
+El servidor y Unity están preconfigurados para funcionar de inmediato con doble clic (iniciar_asistente.bat).
+
+Toda la guía está disponible en PDF y TXT.
+
+
+
+---
+
+📩 ¿Qué espero de ti?
+
+> Una revisión profunda y sugerencias de mejora en el proyecto, incluyendo código, estructura, dependencias, y nuevas ideas para hacerlo más útil, fluido y amigable para usuarios sin experiencia técnica.
+
+
+
+
+---
+
+¿Listo para ayudarme a mejorarlo?
+
+optimiza el código 
+
